@@ -60,3 +60,5 @@
 	<td>incomplete</td>
 </tr>
 </table>
+
+#####Total: 18 weeks
