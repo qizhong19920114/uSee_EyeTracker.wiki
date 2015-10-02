@@ -10,8 +10,13 @@
 
 <table>
 <tr>
-	<td>How and where to get your mobile eye tracking headset</td>
-	<td>How to contribute & get in touch with users and devs</td>
-	<td>Links to download bundles and instructions to build from source</td>	
+	<td>Duration</td>
+	<td>Task</td>
+	<td>Progress</td>
+</tr>
+<tr>
+	<td>Duration</td>
+	<td>Task</td>
+	<td>Progress</td>
 </tr>
 </table>
