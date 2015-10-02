@@ -10,6 +10,7 @@
 
 
 ## Timeline:
+#####Estimated starting time: Oct/12/2015
 <table>
 <tr>
 	<td>Index</td>
@@ -62,4 +63,3 @@
 </table>
 
 #####Total: 18 weeks
-#####Estimated starting time: Oct/12/2015
