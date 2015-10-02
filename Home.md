@@ -4,7 +4,7 @@
 * Other (ASL, FaceLab, Smart Eye, Ergoneers)
 
 ## 3 big parts of the project:
-* Phase 1: data recording
+* Phase 1: [data recording](https://github.com/qizhong19920114/uSee_EyeTracker/wiki/Data-recording)
 * Phase 2: stimulus presentation
 * Phase 3: data analysis
 
