@@ -15,7 +15,7 @@
 	<td>Index</td>
         <td>Duration</td>
 	<td>Task</td>
-	<td>Progress</td>
+	<td>Status</td>
 </tr>
 <tr>
 	<td>1</td>
@@ -38,7 +38,7 @@
 <tr>
 	<td>4</td>
 	<td>4 weeks</td>
-	<td>Adding functions to the GUI (default input project, output [x,y,time] and default setting)</td>
+	<td>Adding functions to the GUI (default input project, background mode during recording, output only [x,y,time], and default setting)</td>
 	<td>incomplete</td>
 </tr>
 <tr>
