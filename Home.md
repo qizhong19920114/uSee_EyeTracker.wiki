@@ -6,7 +6,7 @@
 ## 3 big parts of the project:
 * Phase 1: [data recording](https://github.com/qizhong19920114/uSee_EyeTracker/wiki/Data-recording)
 * Phase 2: [stimulus presentation](https://github.com/qizhong19920114/uSee_EyeTracker/wiki/Stimulus-presentation)
-* Phase 3: [output analysis](https://github.com/qizhong19920114/uSee_EyeTracker/wiki/Data-analysis)
+* Phase 3: [output analysis](https://github.com/qizhong19920114/uSee_EyeTracker/wiki/Output-analysis)
 
 
 ## Timeline:
