@@ -15,8 +15,8 @@
 	<td>Progress</td>
 </tr>
 <tr>
-	<td>Duration</td>
-	<td>Task</td>
-	<td>Progress</td>
+	<td>6 weeks</td>
+	<td>Obtain gaze vector </td>
+	<td>incomplete</td>
 </tr>
 </table>
