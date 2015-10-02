@@ -9,14 +9,6 @@
 * data analysis
 
 <table>
-<tr>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/Getting-Pupil-Hardware">Getting Pupil Hardware</a></td>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/Community">Community</a></td>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/Setup">Setup</a></td>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/User-Guide">User Guide</a></td>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developer-Guide">Developer Guide</a></td>
-</tr>
-<tr>
 	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-01.png" /></td>
 	<td  align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-02.png" /></td>
 	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-03.png" /></td>
