@@ -4,9 +4,9 @@
 * Other (ASL, FaceLab, Smart Eye, Ergoneers)
 
 ## 3 big parts of the project:
-* data recording
-* stimulus presentation
-* data analysis
+* Phase 1: data recording
+* Phase 2: stimulus presentation
+* Phase 3: data analysis
 
 
 ## Timeline:
@@ -62,3 +62,4 @@
 </table>
 
 #####Total: 18 weeks
+#####Estimated starting time: Oct/12/2015
