@@ -10,10 +10,10 @@
 
 <table>
 <tr>
-	<td />6 weeks</td>
-	<td />obtain gaze vector</td>
-	
+	<td>How and where to get your mobile eye tracking headset</td>
+	<td>How to contribute & get in touch with users and devs</td>
+	<td>Links to download bundles and instructions to build from source</td>
+	<td>How to calibrate, make recordings, and visualize data</td>
+	<td>Resources for Pupil developers</td>		
 </tr>
-
-
 </table>
