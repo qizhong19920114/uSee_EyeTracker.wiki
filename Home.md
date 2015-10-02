@@ -26,7 +26,37 @@
 <tr>
 	<td>2</td>
 	<td>2 weeks</td>
-	<td>Calibration/validation (with area of interest selection) </td>
+	<td>Calibration/validation (with area of interest selection and 9 point method) </td>
+	<td>incomplete</td>
+</tr>
+<tr>
+	<td>3</td>
+	<td>2 weeks</td>
+	<td>All the dummy GUI (the previous task are done in command line) </td>
+	<td>incomplete</td>
+</tr>
+<tr>
+	<td>4</td>
+	<td>4 weeks</td>
+	<td>Adding functions to the GUI (default input project, output [x,y,time] and default setting)</td>
+	<td>incomplete</td>
+</tr>
+<tr>
+	<td>5</td>
+	<td>1 weeks</td>
+	<td>Add PC event, audio and video to the output function </td>
+	<td>incomplete</td>
+</tr>
+<tr>
+	<td>6</td>
+	<td>1 weeks</td>
+	<td>Add client mode and server mode (input/output with ethernet cable) </td>
+	<td>incomplete</td>
+</tr>
+<tr>
+	<td>7</td>
+	<td>2 weeks</td>
+	<td>Add 5 marker mode for calibration/validation </td>
 	<td>incomplete</td>
 </tr>
 </table>
