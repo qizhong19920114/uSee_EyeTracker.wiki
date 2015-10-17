@@ -13,7 +13,7 @@
 #####Estimated starting time: Oct/12/2015
 <table>
 <tr>
-	<td>Index</td>
+	<td><sub>Index</sub></td>
         <td>Duration</td>
 	<td>Task</td>
 	<td>Status</td>
